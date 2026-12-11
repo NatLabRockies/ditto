@@ -5,6 +5,11 @@
 [![](https://img.shields.io/badge/docs-ready-blue.svg)](https://nrel.github.io/ditto)
 [![codecov](https://codecov.io/gh/NREL/ditto/branch/master/graph/badge.svg)](https://codecov.io/gh/NREL/ditto)
 
+
+!!! This DiTTo repository has been deprecated. Head over to the repo (https://github.com/NLR-Distribution-Suite/ditto) where DiTTo is being actively maintained. !!!
+
+
+
 DiTTo is the _Distribution Transformation Tool_. It is an open source tool to convert and modify electrical distribution system models. The most common domain of electrical distribution systems is from substations to customers.
 
 ## How it Works
